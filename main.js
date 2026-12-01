@@ -663,6 +663,20 @@
     track.addEventListener('pointercancel', stopDragging);
   };
 
+  const initHeroVisibilityPause = () => {
+    const hero = document.getElementById('hero');
+    if (!hero || !('IntersectionObserver' in window)) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          hero.classList.toggle('is-offscreen', !entry.isIntersecting);
+        });
+      },
+      { threshold: 0.01 }
+    );
+    observer.observe(hero);
+  };
+
   const initArtistParallax = () => {
     const section = document.getElementById('equipo');
     if (!section) return;
@@ -675,6 +689,7 @@
       rafId = null;
       const rect = section.getBoundingClientRect();
       const vh = window.innerHeight || 1;
+      if (rect.bottom < 0 || rect.top > vh) return;
       const total = vh + rect.height;
       const progress = ((vh - rect.top) / total) * 2 - 1;
       const clamped = Math.max(-1, Math.min(1, progress));
@@ -1342,6 +1357,7 @@
     initHeroScrollMorph();
     initPreloader();
     initScrollReveal();
+    initHeroVisibilityPause();
     initArtistParallax();
     initPortfolioFilters();
     initLightbox();
