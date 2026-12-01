@@ -1,0 +1,9 @@
+.git
+.gitignore
+.vercel
+video
+assets/videos
+assets/ref
+info.txt
+studio.json
+README.md

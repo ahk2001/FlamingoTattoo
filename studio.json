@@ -1,0 +1,241 @@
+{
+  "brand": {
+    "name": "Flamingo Tattoo",
+    "tagline": "Estudio de Tatuajes",
+    "city": "Albacete",
+    "neighborhood": "Circunvalación",
+    "year": "2026"
+  },
+  "seo": {
+    "title": "FLAMINGO TATTOO — Estudio de Tatuajes en Albacete (Marina Ferrández)",
+    "description": "Flamingo Tattoo by Marina Ferrández en Albacete (Paseo de la Circunvalación, 45). Especialistas en Realismo Black & Grey, Fine Line, Microrealismo y Blackwork bajo protocolo sanitario homologado."
+  },
+  "contact": {
+    "whatsapp": "34611445942",
+    "phone_display": "+34 611 445 942",
+    "instagram_handle": "flamingo.tattoo",
+    "instagram_url": "https://www.instagram.com/flamingo.tattoo/",
+    "address": "Paseo de la Circunvalación, 45 · 02004 Albacete",
+    "schedule": "Lunes a Viernes · 10:00–14:00 y 16:00–20:00 (con cita previa)",
+    "maps_query": "Flamingo Tattoo by Marina Ferrandez, Paseo de la Circunvalación 45, 02004 Albacete, España",
+    "whatsapp_default_msg": "Hola Flamingo Tattoo, quiero pedir presupuesto para un tatuaje."
+  },
+  "legal": {
+    "company_name": "Flamingo Tattoo by Marina Ferrández",
+    "legal_address": "Paseo de la Circunvalación, 45, 02004 Albacete, España",
+    "health_registry_region": "Castilla-La Mancha",
+    "nif_cif": "",
+    "email": ""
+  },
+  "images": {
+    "hero_desktop": "assets/images/homedesktop.png",
+    "hero_mobile": "assets/images/homemobile.png",
+    "studio_space": "assets/images/studio-space.jpg"
+  },
+  "works_section": {
+    "statement_html": "Piezas reales <span>sin filtros ni retoques.</span> Tinta sólida, trazo preciso y cicatrización honesta <span>en nuestra piel.</span>",
+    "items": [
+      {
+        "image": "assets/images/tattoo-01.jpg",
+        "alt": "Manga completa en realismo black and grey con esculturas clásicas, rosetón gótico, rosas y ojo",
+        "title": "Escultura clásica y gótica",
+        "category": "realismo",
+        "artist": "Equipo Flamingo",
+        "style_label": "Realismo · Manga completa",
+        "year": "2025",
+        "caption": "REALISMO / FLAMINGO TATTOO ALBACETE · BRAZO COMPLETO · BLACK & GREY — ESCULTURA CLÁSICA, ARQUITECTURA GÓTICA Y ROSAS"
+      },
+      {
+        "image": "assets/images/tattoo-02.jpg",
+        "alt": "Tatuaje de realismo black and grey de Cristo, rosetón gótico y ángel en hombro",
+        "title": "Cristo y rosetón gótico",
+        "category": "realismo",
+        "artist": "Equipo Flamingo",
+        "style_label": "Realismo · Hombro y brazo",
+        "year": "2025",
+        "caption": "REALISMO / FLAMINGO TATTOO ALBACETE · HOMBRO · BLACK & GREY — RETRATO SACRO, ROSETÓN GÓTICO Y HACES DE LUZ"
+      },
+      {
+        "image": "assets/images/tattoo-03.jpg",
+        "alt": "Tatuaje en línea fina y microrealismo de sello postal de Colombia con sombrero vueltiao, jeep Willys y mapa",
+        "title": "Sello postal Colombia",
+        "category": "fineline",
+        "artist": "Equipo Flamingo",
+        "style_label": "Fine Line · Microrealismo",
+        "year": "2025",
+        "caption": "FINE LINE / FLAMINGO TATTOO ALBACETE · LÍNEA FINA Y MICROREALISMO — SELLO POSTAL COLOMBIA CON DETALLE BOTÁNICO"
+      },
+      {
+        "image": "assets/images/tattoo-04.jpg",
+        "alt": "Tatuaje de realismo black and grey de la Dama de la Justicia con ojos vendados y balanza en antebrazo",
+        "title": "Dama de la Justicia",
+        "category": "realismo",
+        "artist": "Equipo Flamingo",
+        "style_label": "Realismo · Antebrazo",
+        "year": "2025",
+        "caption": "REALISMO / FLAMINGO TATTOO ALBACETE · ANTEBRAZO · BLACK & GREY — TEMIS CON VENDA, HOJAS Y BALANZA EN DETALLE"
+      },
+      {
+        "image": "assets/images/tattoo-05.jpg",
+        "alt": "Tatuaje realista en blanco y negro de navío fantasma, faro, olas y cráneo sobre mapa náutico en hombro",
+        "title": "Navío, faro y cráneo",
+        "category": "realismo",
+        "artist": "Equipo Flamingo",
+        "style_label": "Realismo · Hombro",
+        "year": "2025",
+        "caption": "REALISMO / FLAMINGO TATTOO ALBACETE · HOMBRO · BLACK & GREY — NAVÍO ENTRE OLAS, FARO Y CRÁNEO NÁUTICO"
+      },
+      {
+        "image": "assets/images/tattoo-06.jpg",
+        "alt": "Tatuaje conceptual de guerrero espartano, líneas geométricas, frase Smile y rosa en antebrazo",
+        "title": "Guerrero y geometría",
+        "category": "blackwork",
+        "artist": "Equipo Flamingo",
+        "style_label": "Blackwork & Fine Line · Antebrazo",
+        "year": "2025",
+        "caption": "BLACKWORK & FINE LINE / FLAMINGO TATTOO ALBACETE · ANTEBRAZO — GUERRERO ESPARTANO, GEOMETRÍA Y ROSA EN SOMBRAS"
+      }
+    ]
+  },
+  "artist": {
+    "role_eyebrow": "Fundadora & Artista principal · Flamingo Tattoo",
+    "name": "Marina Ferrández",
+    "specialty": "Fine Line, Microrealismo & Realismo Black & Grey",
+    "image": "assets/images/artist-01.jpg",
+    "alt": "Marina Ferrández, fundadora y tatuadora principal en Flamingo Tattoo Albacete"
+  },
+  "team": [
+    {
+      "name": "Zule Martínez",
+      "role": "Artista residente",
+      "specialty": "Fine Line & Sombras Blackwork",
+      "image": "assets/images/artist-02.jpg",
+      "alt": "Zule Martínez, tatuadora en Flamingo Tattoo Albacete"
+    },
+    {
+      "name": "Ronaldo",
+      "role": "Artista residente",
+      "specialty": "Realismo Black & Grey",
+      "image": "assets/images/artist-03.jpg",
+      "alt": "Ronaldo en el estudio Flamingo Tattoo Albacete"
+    }
+  ],
+  "showcase": {
+    "eyebrow": "Archivo técnico · Sin filtros",
+    "heading": "Piezas en detalle",
+    "items": [
+      {
+        "image": "assets/images/tattoo-07.jpg",
+        "alt": "Manga de realismo black and grey combinando escultura velada, personajes de cine y retrato de perro",
+        "tab_title": "Escultura velada y cine",
+        "tab_subtitle": "Realismo · Flamingo Tattoo",
+        "stage_title": "Manga de escultura velada y tributo",
+        "desc": "Composición continua en blanco y negro que combina escultura velada hiperrealista con personajes animados y retrato de mascota, integrada con sombras suaves.",
+        "artist": "Equipo Flamingo",
+        "zone": "Brazo completo",
+        "duration": "Proyecto completo · Black & Grey",
+        "style": "Realismo"
+      },
+      {
+        "image": "assets/images/tattoo-03.jpg",
+        "alt": "Tatuaje en línea fina y microrealismo de sello postal de Colombia con sombrero vueltiao y mapa",
+        "tab_title": "Sello postal Colombia",
+        "tab_subtitle": "Fine Line · Flamingo Tattoo",
+        "stage_title": "Sello postal en línea fina",
+        "desc": "Línea fina ejecutada con aguja de precisión para definir el sombrero vueltiao, paisaje cafetero, jeep y silueta geográfica sin saturar los trazos.",
+        "artist": "Equipo Flamingo",
+        "zone": "Brazo / Pierna",
+        "duration": "1 sesión · Fine Line",
+        "style": "Fine Line"
+      },
+      {
+        "image": "assets/images/tattoo-08.jpg",
+        "alt": "Tatuaje en blanco y negro de Jack Skellington y Zero bajo una farola con efecto bokeh en hombro",
+        "tab_title": "Jack Skellington y Zero",
+        "tab_subtitle": "Realismo · Flamingo Tattoo",
+        "stage_title": "Jack y Zero con fondo bokeh",
+        "desc": "Pieza en hombro y brazo superior trabajada con negros profundos, texturas limpias y fondo desenfocado tipo bokeh para aportar profundidad.",
+        "artist": "Equipo Flamingo",
+        "zone": "Hombro y brazo",
+        "duration": "Sesión completa · Black & Grey",
+        "style": "Realismo"
+      },
+      {
+        "image": "assets/images/tattoo-09.jpg",
+        "alt": "Tatuaje realista de ojo detallado entre dos rosas y números romanos en antebrazo",
+        "tab_title": "Ojo, rosas y fechas",
+        "tab_subtitle": "Realismo · Flamingo Tattoo",
+        "stage_title": "Ojo realista entre rosas y fechas",
+        "desc": "Sombreado aterciopelado en pétalos y contraste limpio en iris y pestañas, enmarcando fechas en números romanos adaptadas al antebrazo.",
+        "artist": "Equipo Flamingo",
+        "zone": "Antebrazo interior",
+        "duration": "Sesión completa · Black & Grey",
+        "style": "Realismo"
+      }
+    ]
+  },
+  "reviews": {
+    "title": "Clientes que confían en nuestra tinta.",
+    "subtitle": "Opiniones reales sobre el trato cercano en Albacete, la limpieza de las cabinas y el resultado tras la cicatrización.",
+    "items": [
+      {
+        "quote": "\"Me tatué con Marina y el asesoramiento previo con el tamaño y la ubicación me dio muchísima tranquilidad.\"",
+        "detail": "Líneas finas súper limpias, cero prisas durante la sesión y un estudio muy cuidado en pleno Paseo de la Circunvalación.",
+        "author": "Lucía Sánchez",
+        "initials": "LS",
+        "style": "Fine Line"
+      },
+      {
+        "quote": "\"Zule tiene una mano finísima y una paciencia enorme incluso en zonas con mucho sombreado.\"",
+        "detail": "Desde que entras te hacen sentir cómodo, cuidan cada detalle y la curación fue impecable siguiendo sus pautas.",
+        "author": "Carlos Navarro",
+        "initials": "CN",
+        "style": "Black & Grey"
+      },
+      {
+        "quote": "\"Vine por recomendación para una manga en realismo y el contraste de sombras quedó increíble.\"",
+        "detail": "Abren todo el material estéril delante de ti, presupuesto claro por WhatsApp y relación calidad-precio de diez.",
+        "author": "Javier Martínez",
+        "initials": "JM",
+        "style": "Realismo"
+      },
+      {
+        "quote": "\"Era mi primer tatuaje y estaba nerviosa, pero el trato cercano de todo el equipo lo hizo facilísimo.\"",
+        "detail": "Ambiente tranquilo, higiene impecable y seguimiento atento hasta que la pieza estuvo completamente curada. Repetiré seguro.",
+        "author": "Paula Gómez",
+        "initials": "PG",
+        "style": "Microrealismo"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "¿Cómo reservo cita y cómo funciona la señal?",
+      "answer": "Escríbenos por WhatsApp con tu idea, zona del cuerpo y tamaño aproximado. Para bloquear día y cabina solicitamos una señal (por Bizum, tarjeta o en el estudio) que se descuenta íntegramente del precio final del tatuaje. Si necesitas cambiar la fecha, avísanos con al menos 48 horas de antelación."
+    },
+    {
+      "question": "¿Qué estilos trabajáis en Flamingo Tattoo Albacete?",
+      "answer": "En nuestro estudio del Paseo de la Circunvalación, 45 cubrimos desde Fine Line, mini-tatuajes y microrealismo hasta grandes proyectos en Realismo Black & Grey, Blackwork y Cover-ups personalizados."
+    },
+    {
+      "question": "¿Qué cuidados debo seguir después de tatuarme?",
+      "answer": "Al terminar colocamos un parche protector o film según la pieza y te entregamos las pautas de curación: lavado con jabón neutro, hidratación ligera sin exceso, evitar sol directo, piscina o mar durante 15 días y no arrancar las costras."
+    },
+    {
+      "question": "¿Cuál es la edad mínima para tatuarse en el estudio?",
+      "answer": "La edad mínima es de 18 años cumplidos, presentando DNI, NIE o pasaporte en vigor el día de la cita. No realizamos tatuajes a menores."
+    },
+    {
+      "question": "¿Qué métodos de pago aceptáis en el estudio?",
+      "answer": "Aceptamos Bizum, tarjeta de débito o crédito y efectivo directamente en el estudio. Todos los presupuestos se confirman con claridad antes de empezar la sesión."
+    }
+  ],
+  "triage": {
+    "styles": ["Realismo", "Fine Line", "Microrealismo", "Blackwork", "Cover-up", "A consultar"],
+    "slots": [
+      { "label": "Flexible", "value": "Flexible", "default": true },
+      { "label": "Mañana", "value": "Mañana (10:00–14:00)", "default": false },
+      { "label": "Tarde", "value": "Tarde (16:00–20:00)", "default": false }
+    ]
+  }
+}
